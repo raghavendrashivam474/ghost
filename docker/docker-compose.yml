@@ -1,0 +1,15 @@
+services:
+  rushdb:
+    image: rushdb/rushdb:latest
+    container_name: ghost-rushdb-dev
+    ports:
+      - "7687:3000"
+    environment:
+      - RUSHDB_STORAGE_PATH=/data
+      - RUSHDB_TOKEN=ghost-dev-token
+    volumes:
+      - rushdb_data:/data
+    restart: unless-stopped
+
+volumes:
+  rushdb_data:

@@ -33,3 +33,14 @@ dist/
 # Temporary
 tmp/
 temp/
+
+# GHOST Local Runtime & Artifacts
+*.db
+*.db-wal
+*.db-shm
+ghost.db
+ghost_test.db
+.coverage.*
+*.pyc
+*.pyo
+*.pyd
